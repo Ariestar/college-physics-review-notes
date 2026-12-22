@@ -414,7 +414,7 @@
 == A 卷计算题详解与评分点
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[A 二（1）（15 分）]
-#strong[题目]：略（见 A 卷）。
+#strong[题目]：无限长直导线 $I_1 = 20 "A"$；(1) 距 $a = 5.0 "cm"$ 处 $B$；(2) 该处电子 $v = 2.0 times 10^6 "m/s"$ 垂直 $B$ 作圆周运动的 $R, T$；(3) 距 $b = 10 "cm"$ 处平行放置长 $l = 0.20 "m"$、同向 $I_2 = 5.0 "A"$ 的导线受力。
 #linebreak()
 #strong[解]：
 (1) 无限长直导线磁场
@@ -428,7 +428,7 @@ $ F = I_2 l B' = 5.0 times 0.20 times 4.0 times 10^(-5) = 4.0 times 10^(-5) "N"$
 #scorebox[公式 $B = mu_0 I/(2 pi a)$ 对（2 分）；代入得 80 μT（2 分）；方向说明（1 分）；$R$ 公式（2 分）；$R$ 结果 1.42 cm（2 分）；$T$ 公式（1 分）；$T$ 结果 $4.47 times 10^(-7) "s"$（2 分）；$B'$ 与 $F$ 公式（2 分）；$F = 4.0 times 10^(-5) "N"$ 及“相吸”（1 分）。]
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[A 二（2）（15 分）]
-#strong[题目]：略（见 A 卷）。
+#strong[题目]：长 $L = 0.50 "m"$ 的棒 $O A$ 在 $B = 0.50 "T"$ 中绕 $O$ 以 $omega = 100 "rad/s"$ 转动；(1) 动生电动势与高电势端；(2) 接 $R = 5.0 Omega$ 的电流与功率；(3) 维持匀速的外力矩。
 #linebreak()
 #strong[解]：
 (1) 转棒动生电动势
@@ -441,7 +441,7 @@ $ P_"外" = tau omega = P arrow.r tau = P/omega = 7.81/100 = 0.0781 "N" dot "m" 
 #scorebox[$cal(E) = 1/2 B omega L^2$（3 分）；代入得 6.25 V（2 分）；$A$ 端电势高判断（2 分）；$I = cal(E)/R$（2 分）；$I = 1.25 "A"$（1 分）；$P = cal(E)^2/R = 7.81 "W"$（2 分）；力矩与功率关系 $P = tau omega$（2 分）；$tau = 0.078 "N" dot "m"$（1 分）。]
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[A 二（3）（12 分）]
-#strong[题目]：略（见 A 卷）。
+#strong[题目]：牛顿环 $R = 2.0 "m"$，空气膜，$lambda = 600 "nm"$；(1) 第 5 级暗环半径；(2) 第 5 级明环半径；(3) 充水 $n = 1.33$ 后第 5 级暗环半径；(4) 由 $r_k, r_(k+5)$ 求 $R$ 的公式。
 #linebreak()
 #strong[解]：
 (1) 空气膜牛顿环暗环：$r_"暗"^2 = k R lambda$，$k = 5$：
@@ -455,7 +455,7 @@ $ R = (r_(k+5)^2 - r_k^2)/(5 lambda) $。
 #scorebox[暗环公式 $r^2 = k R lambda$（2 分）；$r_5 = 2.45 "mm"$（2 分）；明环公式 $(2k-1)$（2 分）；$r'_5 = 2.32 "mm"$（2 分）；充水 $r^2 = k R lambda/n$（2 分）；$R$ 公式（2 分）。]
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[A 二（4）（13 分）]
-#strong[题目]：略（见 A 卷）。
+#strong[题目]：飞船 $v = 0.80c$ 飞往地球系测得距离 $4.0$ 光年的恒星；(1) 地球系时间；(2) 飞船固有时；(3) 飞船系测得距离；(4) $m_0 = 1.0 times 10^4 "kg"$ 时地球系测得动能。
 #linebreak()
 #strong[解]：
 $ gamma = 1/sqrt(1 - 0.80^2) = 1/sqrt(0.36) = 5/3 = 1.667 $。
@@ -494,7 +494,7 @@ $ E_k = (gamma - 1) m_0 c^2 = (5/3 - 1) times 1.0 times 10^4 times (3.0 times 10
 == B 卷计算题详解与评分点
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[B 二（1）（14 分）]
-#strong[题目]：略（见 B 卷）。
+#strong[题目]：圆形极板 $R = 0.10 "m"$、间距 $d = 2.0 "mm"$，$U = 200 sin(1.0 times 10^4 t) "V"$；(1) $E(t)$ 与 $j_D(t)$；(2) $I_(D max)$；(3) $dif E/dif t$ 最大时 $r = 0.050 "m"$ 处 $B$；(4) 填 $epsilon_r = 4.0$ 介质后 $j_D$ 变为几倍。
 #linebreak()
 #strong[解]：
 (1) 极板间匀强电场 $E = U/d = (200 sin omega t)/(2.0 times 10^(-3))) = 1.0 times 10^5 sin(1.0 times 10^4 t) "V/m"$。
@@ -509,7 +509,7 @@ $ B = (mu_0 j_D r)/2 = (4 pi times 10^(-7) times 8.85 times 10^(-3) times 0.050)
 #scorebox[$E(t)$ 表达式（2 分）；$j_D = epsilon_0 partial E/partial t$（2 分）；$j_D$ 振幅 $8.85 times 10^(-3) "A/m"^2$（2 分）；$I_D = j_D pi R^2$（2 分）；$I_(D max) = 2.78 times 10^(-4) "A"$（2 分）；$B = mu_0 j_D r/2$（2 分）；$B = 2.78 times 10^(-10) "T"$（1 分）；$epsilon_r$ 倍（1 分）。]
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[B 二（2）（14 分）]
-#strong[题目]：略（见 B 卷）。
+#strong[题目]：光栅 500 线 / mm，$a = 0.50 mu "m"$，$lambda = 600 "nm"$ 垂直入射；(1) $d$；(2) 第一级衍射角；(3) 最大级次、缺级与谱线总数；(4) 改用 $lambda' = 400 "nm"$ 时最大级次与谱线数。
 #linebreak()
 #strong[解]：
 (1) $d = (1 "mm")/500 = 2.0 times 10^(-3) "mm" = 2.0 mu "m"$。
@@ -519,7 +519,7 @@ $ B = (mu_0 j_D r)/2 = (4 pi times 10^(-7) times 8.85 times 10^(-3) times 0.050)
 #scorebox[$d = 2.0 mu "m"$（2 分）；光栅方程与 $theta_1 = 17.5 degree$（3 分）；$k_max < d/lambda$ 判 $k_max = 3$（2 分）；缺级 $k = 4k'$ 说明（2 分）；可见 7 条（2 分）；$lambda' = 400 "nm"$ 时 $k_max = 4$ 且 $+-4$ 缺级（2 分）；可见仍 7 条（1 分）。]
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[B 二（3）（14 分）]
-#strong[题目]：略（见 B 卷）。
+#strong[题目]：$lambda_0 = 0.0200 "nm"$ 的 X 射线康普顿散射 $phi = 90 degree$；(1) $lambda_0$ 对应的散射波长与 $Delta lambda$；(2) 反冲电子动能；(3) 电子动量大小与方向；(4) 用散射后 X 射线照射铝（$A = 4.2 "eV"$）能否光电效应及铝红限。
 #linebreak()
 #strong[解]：
 (1) $Delta lambda = lambda_c(1 - cos 90 degree) = lambda_c = 0.00243 "nm"$；$lambda' = 0.0200 + 0.00243 = 0.02243 "nm"$。
@@ -532,7 +532,7 @@ $ p_e = h sqrt(1/lambda_0^2 + 1/(lambda')^2) = (6.63 times 10^(-34)))/(10^(-12))
 #scorebox[偏移公式与 $Delta lambda = 0.00243 "nm"$（2 分）；$lambda' = 0.02243 "nm"$（2 分）；$E_0$ 与 $E'$（2 分）；$E_k = 6.72 "keV"$（2 分）；动量矢量式与大小 $4.44 times 10^(-20)$（3 分）；方向 $138 degree$ / 与 $+x$ 成 $42 degree$（1 分）；能发生光电效应与红限 296 nm（2 分）。]
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[B 二（4）（13 分）]
-#strong[题目]：略（见 B 卷）。
+#strong[题目]：电子在一维无限深势阱 $a = 0.50 "nm"$ 中；(1) $E_1$ 与 $E_3$；(2) 归一化波函数、基态概率密度与最大位置；(3) 基态在 $0 < x < a/3$ 的概率；(4) $a' = 1.0 "cm"$ 时 $E_1$ 及物理意义。
 #linebreak()
 #strong[解]：
 (1) $E_1 = h^2/(8 m_e a^2) = (6.63 times 10^(-34))^2/(8 times 9.11 times 10^(-31) times (0.50 times 10^(-9))^2) = 2.41 times 10^(-19) "J" = 1.51 "eV"$。

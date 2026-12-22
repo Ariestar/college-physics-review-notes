@@ -519,7 +519,7 @@ $ B = (mu_0 j_D r)/2 = (4 pi times 10^(-7) times 8.85 times 10^(-3) times 0.050)
 #scorebox[$d = 2.0 mu "m"$（2 分）；光栅方程与 $theta_1 = 17.5 degree$（3 分）；$k_max < d/lambda$ 判 $k_max = 3$（2 分）；缺级 $k = 4k'$ 说明（2 分）；可见 7 条（2 分）；$lambda' = 400 "nm"$ 时 $k_max = 4$ 且 $+-4$ 缺级（2 分）；可见仍 7 条（1 分）。]
 
 #text(size: 11.5pt, fill: navy, weight: "bold")[B 二（3）（14 分）]
-#strong[题目]：$lambda_0 = 0.0200 "nm"$ 的 X 射线康普顿散射 $phi = 90 degree$；(1) $lambda_0$ 对应的散射波长与 $Delta lambda$；(2) 反冲电子动能；(3) 电子动量大小与方向；(4) 用散射后 X 射线照射铝（$A = 4.2 "eV"$）能否光电效应及铝红限。
+#strong[题目]：$lambda_0 = 0.0200 "nm"$ 的 X 射线康普顿散射 $phi = 90 degree$；(1) 散射光波长 $lambda'$ 与偏移量 $Delta lambda$；(2) 反冲电子动能；(3) 电子动量大小与方向；(4) 用散射后 X 射线照射铝（$A = 4.2 "eV"$）能否光电效应及铝红限。
 #linebreak()
 #strong[解]：
 (1) $Delta lambda = lambda_c(1 - cos 90 degree) = lambda_c = 0.00243 "nm"$；$lambda' = 0.0200 + 0.00243 = 0.02243 "nm"$。

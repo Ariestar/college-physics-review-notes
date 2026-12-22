@@ -69,7 +69,7 @@
 ]
 
 #example("白光单缝衍射：某级明纹与另一波长暗纹重合（课件例 2）")[
-  #strong[题目]：白光垂直照射单缝，波长 $lambda' = 650 "nm"$ 的第一级暗纹恰与未知波长 $lambda$ 的第一级明纹重合。求 $lambda$。
+  #strong[题目]：白光垂直照射同一单缝，在同一衍射角方向上，波长 $lambda' = 650 "nm"$ 光的第一级暗纹恰好与某一未知波长 $lambda$ 光的第一级明纹重合。求该未知波长 $lambda$。
 
   #strong[解]：同一衍射角 $theta$ 满足
   $ a sin theta = 1 dot lambda' quad ("650 nm 第一级暗纹"), quad a sin theta = (2 times 1 + 1) lambda/2 = 3 lambda/2 quad ("未知光第一级明纹"). $
@@ -168,7 +168,7 @@
 ]
 
 #example("斜入射光栅的最高级次（课件例 3 类型）")[
-  #strong[题目]：每厘米 5000 条刻线的光栅，波长 $lambda = 700 "nm"$ 的光以入射角 $i = 30 degree$ 斜入射。求最多能观察到第几级谱线。
+  #strong[题目]：每厘米 5000 条刻线的光栅，波长 $lambda = 700 "nm"$ 的单色平行光以入射角 $i = 30 degree$ 斜入射到光栅上。求在衍射光与入射光位于光栅法线异侧时，最多能观察到第几级谱线（取整数）。
 
   #strong[解]：$d = 10 "mm"/5000 = 2.0 times 10^(-3) "mm" = 2.0 mu "m"$。取异侧衍射（$delta = d(sin theta + sin i) = k lambda$），$theta$ 最大取 $90 degree$：
   $ k_max <= (d(sin 90 degree + sin 30 degree))/lambda = (2.0 mu "m" times 1.5)/(0.700 mu "m") = 4.29 arrow.r k_max = 4. $

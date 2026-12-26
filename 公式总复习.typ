@@ -7,18 +7,18 @@
   author: "wolllf (https://github.com/Ariestar)",
 )
 #set page(paper: "a4", margin: (x: 4.2mm, y: 3.4mm), numbering: none)
-#set text(font: ("Times New Roman", "SimSun"), size: 8.45pt, lang: "zh", region: "cn")
+#set text(font: ("Times New Roman", "SimSun"), size: 8.15pt, lang: "zh", region: "cn")
 
 #let sec(t, st: "") = block(
   width: 100%, above: 2.6pt, below: 1.4pt,
 )[
   #set par(leading: 0.28em, spacing: 0.28em)
-  #text(size: 9.05pt)[#t]
+  #text(size: 8.75pt)[#t]
 ]
 
 #let L(body) = block(width: 100%, above: 0.65pt, below: 0.65pt)[
   #set par(justify: false, leading: 0.32em, spacing: 0.32em, first-line-indent: 0em)
-  #set text(size: 8.22pt)
+  #set text(size: 7.98pt)
   #body
 ]
 
@@ -35,13 +35,13 @@
       #lab[守恒与旋转带电] $nabla dot bold(j)=-(partial rho_q)/(partial t)$（守恒），恒定 $nabla dot bold(j)=0$；旋转带电体 $I=Q/T=Q omega/(2 pi)$；均匀带电圆环 $Q=2 pi R lambda$，$I=lambda omega R$；旋转带电圆环磁矩 $m=1/2 Q omega R^2$，均匀带电圆盘 $m=1/4 Q omega R^2$。
     ]
     #L[
-      #lab[毕奥–萨伐尔] $dif bold(B)=(mu_0)/(4 pi)(I dif bold(l) times hat(bold(r)))/r^2$，$dif B=(mu_0 I dif l sin theta)/(4 pi r^2)$，$bold(B)=integral dif bold(B)$；低速运动电荷 $bold(B)=(mu_0)/(4 pi)(q bold(v) times hat(bold(r)))/r^2$。
+      #lab[毕奥–萨伐尔] $dif bold(B)=(mu_0)/(4 pi)(I dif bold(l) times hat(bold(r)))/r^2$，$dif B=(mu_0 I dif l sin theta)/(4 pi r^2)$，$bold(B)=integral dif bold(B)$；对称式：点电荷 $E=q/(4 pi epsilon_0 r^2)$ ↔ $c B=(1/(4 pi epsilon_0))((I/c) dif bold(l) times hat(bold(r)))/r^2$；低速运动电荷 $bold(B)=(mu_0)/(4 pi)(q bold(v) times hat(bold(r)))/r^2$（$c B=(1/(4 pi epsilon_0))(q(bold(v)/c) times hat(bold(r)))/r^2$）。
     ]
     #L[
-      #lab[常见磁场] 无限长直导线 $(mu_0 I)/(2 pi r)$；半无限长（垂足在端点）$(mu_0 I)/(4 pi r)$；有限长 $(mu_0 I)/(4 pi r)(sin theta_1+sin theta_2)$（角从垂线量）；圆电流圆心 $(mu_0 I)/(2 R)$；半圆 $(mu_0 I)/(4 R)$；圆弧 $(mu_0 I phi)/(4 pi R)$；圆电流轴线 $(mu_0 I R^2)/(2(R^2+x^2)^(3/2))$；正方形框中心（边长 $a$）$(2 sqrt(2) mu_0 I)/(pi a)$；长螺线管 $mu_0 n I$，端面 $1/2 mu_0 n I$；螺绕环 $(mu_0 N I)/(2 pi r)$；无限大电流面 $(mu_0 K)/2$；多匝乘 $N$。
+      #lab[常见磁场（括号内为对称量 $c B$）] 无限长直导线 $B=(mu_0 I)/(2 pi r)$（$c B=(I/c)/(2 pi epsilon_0 r)$，电侧 $E=lambda/(2 pi epsilon_0 r)$）；半无限长（垂足在端点）$(mu_0 I)/(4 pi r)$；有限长 $(mu_0 I)/(4 pi r)(sin theta_1+sin theta_2)$（角从垂线量）；圆电流圆心 $(mu_0 I)/(2 R)$；半圆 $(mu_0 I)/(4 R)$；圆弧 $(mu_0 I phi)/(4 pi R)$；圆电流轴线 $(mu_0 I R^2)/(2(R^2+x^2)^(3/2))$；正方形框中心（边长 $a$）$(2 sqrt(2) mu_0 I)/(pi a)$；长螺线管 $mu_0 n I$（$c B=((n I)/c)/epsilon_0$），端面 $1/2 mu_0 n I$；螺绕环 $(mu_0 N I)/(2 pi r)$（$c B=((N I)/c)/(2 pi epsilon_0 r)$）；无限大电流面 $(mu_0 K)/2$（$c B=(K/c)/(2 epsilon_0)$，电侧 $E=sigma/(2 epsilon_0)$）；多匝乘 $N$。
     ]
     #L[
-      #lab[磁通·高斯·安培] $Phi_B=integral_S bold(B) dot dif bold(S)=B S cos theta$；$∯_S bold(B) dot dif bold(S)=0$；真空恒定 $integral.cont_L bold(B) dot dif bold(l)=mu_0 I_"in"$。载流实心圆柱：$B=(mu_0 I r)/(2 pi R^2)$（$r<R$），$B=(mu_0 I)/(2 pi r)$（$r>=R$）；圆柱壳：$0$（$r<R$），$(mu_0 I)/(2 pi r)$（$r>R$）。偏心空腔用补偿法：$B_"腔内"=(mu_0 J d)/2$，$J=I/(pi(R^2-r^2))$，$d$ 为轴距。
+      #lab[高斯·安培（对称辅助场 $D <-> H/c$）] $Phi_B=integral_S bold(B) dot dif bold(S)=B S cos theta$；电 $∯_S bold(D) dot dif bold(S)=Q_f$ ｜ 磁 $∯_S bold(B) dot dif bold(S)=0$；安培 $integral.cont_L bold(H) dot dif bold(l)=I_f$，$integral.cont_L bold(B) dot dif bold(l)=mu_0 I_"in"$。载流实心圆柱：$B=(mu_0 I r)/(2 pi R^2)$（$r<R$，$c B=(j/c)r/(2 epsilon_0)$），$B=(mu_0 I)/(2 pi r)$（$r>=R$，$c B=(I/c)/(2 pi epsilon_0 r)$）；圆柱壳 $0$（$r<R$），$(mu_0 I)/(2 pi r)$（$r>R$）；偏心空腔补偿 $B_"腔内"=(mu_0 J d)/2$，$J=I/(pi(R^2-r^2))$，$d$ 轴距。
     ]
     #L[
       #lab[安培力·磁矩] $dif bold(F)=I dif bold(l) times bold(B)$；直导线 $F=B I l sin theta$；匀强磁场弯曲导线 $bold(F)=I bold(L)_(A B) times bold(B)$；平行直导线单位长 $F/l=(mu_0 I_1 I_2)/(2 pi d)$；磁矩 $bold(m)=N I S bold(n)$，$bold(tau)=bold(m) times bold(B)$，$tau=N B I S sin theta$；磁偶极子势能 $U=-m B cos theta$；恒流外场给定磁力功 $A=I Delta Phi_"外"$（多匝用磁通链）。
@@ -55,7 +55,7 @@
 
     #sec("第 13 章　磁介质")
     #L[
-      #lab[三对对称量与关系] 自由源 $Q_f <-> I_f$，辅助场 $D <-> H$，实际场 $E <-> B$，响应 $P <-> M$；$E=(D-P)/epsilon_0=D/epsilon$，$B=mu_0(H+M)=mu H$；$epsilon_r=1+chi_e$，$mu_r=1+chi_m$，$epsilon=epsilon_0 epsilon_r$，$mu=mu_0 mu_r$；反求 $P=D-epsilon_0 E$，$M=B/mu_0-H$；线性 $P=epsilon_0 chi_e E$，$M=chi_m H$。口诀：电除磁乘，电减磁加。真正同量纲对照用 $E <-> c B$，$D <-> H/c$，$P <-> M/c$。
+      #lab[三对对称量] 基本场 $E <-> c B$，辅助场 $D <-> H/c$，响应 $P <-> M/c$（介质 $c -> u$）；电：$E=(D-P)/epsilon_0=D/epsilon$，$D=epsilon_0 E+P=epsilon E$，$P=D-epsilon_0 E=epsilon_0 chi_e E$；磁：$B=mu_0(H+M)=mu H$，$H=B/mu_0-M$，$M=B/mu_0-H=chi_m H$；$epsilon_r=1+chi_e$，$mu_r=1+chi_m$，$epsilon=epsilon_0 epsilon_r$，$mu=mu_0 mu_r$。口诀：电除磁乘，电减磁加。
     ]
     #L[
       #lab[磁化强度与磁化电流] $bold(p)=q bold(l)$，$bold(m)=I bold(S)$；$bold(P)=(sum bold(p)_i)/(Delta V)$，$bold(M)=(sum bold(m)_i)/(Delta V)$；$sigma_b=bold(P) dot bold(n)=P cos theta$，$bold(j)_s=bold(M) times bold(n)$，$j_s=M sin theta$；$Q_b=sigma_b S$，$I_s=j_s l_(perp)$，$p_"总"=P V$，$m_"总"=M V$（均匀分布）。均匀轴向磁化圆柱 $M=j_s=I_s/l=m/(pi R^2 l)$；环向磁化圆筒每个柱面 $I_s=2 pi R j_s$（内外反向）；$j_s$ 面电流密度 A/m，乘垂直电流截线长度。
@@ -78,7 +78,7 @@
       #lab[自感与互感] 自感 $Psi=L I$，$L=(N Phi)/I$，电动势 $-L dot(I)$；互感 $Psi_(21)=M I_1$，$M=(N_2 Phi_(21))/(I_1)$，电动势 $-M dot(I)_1$；长直螺线管 $L=(mu N^2 S)/l=mu n^2 V$；同轴长螺线管 $M=(mu N_1 N_2 S_"公共")/l$；$|M|=k sqrt(L_1 L_2)$；串联 $L=L_1+L_2+-2|M|$；同轴电缆 $L=(mu l)/(2 pi) ln(R_2/R_1)$。注意互感 $M$（H）与磁化强度 $M$（A/m）不同。
     ]
     #L[
-      #lab[电·磁场能量] 电：$Q=C U$，$C=(epsilon S)/d$，$W_e=1/2 C U^2=Q^2/(2C)$，$w_e=1/2 E D=1/2 epsilon E^2=D^2/(2 epsilon)$；磁：$Psi=L I$，$L=(mu N^2 S)/l$，$W_m=1/2 L I^2=Psi^2/(2L)$，$w_m=1/2 B H=1/2 mu H^2=B^2/(2 mu)$；$W=integral_V w dif V$，$L=2W_m/I^2$；柱壳 $dif V=2 pi r l dif r$，球壳 $dif V=4 pi r^2 dif r$。
+      #lab[电·磁场能量] 电：$Q=C U$，$C=(epsilon S)/d$，$W_e=1/2 C U^2=Q^2/(2C)$，$w_e=1/2 E D=1/2 epsilon E^2=D^2/(2 epsilon)$ ｜ 磁：$Psi=L I$，$L=(mu N^2 S)/l$，$W_m=1/2 L I^2=Psi^2/(2L)$，$w_m=1/2 B H=1/2 mu H^2=B^2/(2 mu)$（真空 $=1/2 epsilon_0(c B)^2$）；$W=integral_V w dif V$，$L=2W_m/I^2$；柱壳 $dif V=2 pi r l dif r$，球壳 $dif V=4 pi r^2 dif r$。
     ]
   ], [
     // ================= 第二栏 =================
@@ -87,7 +87,7 @@
       #lab[位移电流] $bold(j)_d=(partial bold(D))/(partial t)$，$I_d=(dif Phi_D)/(dif t)$；均匀垂直电场 $I_d=epsilon S dot(E)$；圆形平行板电容器 $I_d=epsilon pi R^2 dot(E)$；充电时 $I_d=I_c=C dot(U)$；全电流 $I_"全"=I_c+I_d$，$nabla dot(bold(j)_c+(partial bold(D))/(partial t))=0$。区分全电流与磁介质磁化电流。
     ]
     #L[
-      #lab[麦克斯韦方程组] 积分：$∯_S bold(D) dot dif bold(S)=Q_f$，$∯_S bold(B) dot dif bold(S)=0$，$integral.cont_L bold(E) dot dif bold(l)=-dot(Phi)_B$，$integral.cont_L bold(H) dot dif bold(l)=I_f+dot(Phi)_D$；微分：$nabla dot bold(D)=rho_f$，$nabla dot bold(B)=0$，$nabla times bold(E)=-partial_t bold(B)$，$nabla times bold(H)=bold(j)_f+partial_t bold(D)$。口诀：面 $D B$，线 $E H$；电有荷、磁无荷，磁变负、电变加。
+      #lab[麦克斯韦方程组] 积分：电 $∯_S bold(D) dot dif bold(S)=Q_f$ ｜ 磁 $∯_S bold(B) dot dif bold(S)=0$；电 $integral.cont_L bold(E) dot dif bold(l)=-dot(Phi)_B$ ｜ 磁 $integral.cont_L bold(H) dot dif bold(l)=I_f+dot(Phi)_D$；微分：电 $nabla dot bold(D)=rho_f$，$nabla times bold(E)=-partial_t bold(B)$ ｜ 磁 $nabla dot bold(B)=0$，$nabla times bold(H)=bold(j)_f+partial_t bold(D)$。口诀：面 $D B$，线 $E H$；电有荷、磁无荷，磁变负、电变加。
     ]
     #L[
       #lab[圆对称感生场] 磁变生电：$E=r/2|dot(B)|$（$r<R$），$E=(R^2)/(2r)|dot(B)|$（$r>R$）；电变生磁：$H=r/2|dot(D)|$（$r<R$），$H=(R^2)/(2r)|dot(D)|$（$r>R$）。
@@ -96,7 +96,7 @@
       #lab[电磁波] $u=1/sqrt(mu epsilon)$，$c=1/sqrt(mu_0 epsilon_0)$，$n=c/u=sqrt(epsilon_r mu_r)$；波动方程 $nabla^2 bold(E)=mu epsilon partial_t^2 bold(E)$，$bold(B)$ 同；平面行波 $E=E_0 cos(omega t-k x+phi)$，$B=B_0 cos(omega t-k x+phi)$；$u=lambda nu=omega/k$，$E=u B$，$E/H=sqrt(mu/epsilon)$；$bold(E) perp bold(B)$，$bold(E) times bold(H)$ 指向传播方向。
     ]
     #L[
-      #lab[能流·光强·辐射压] 真空 $E=c B$；瞬时 $w_e=1/2 epsilon_0 E^2$，$w_m=B^2/(2 mu_0)$，$w_e=w_m$；平均 $1/4 epsilon_0 E_0^2$、$B_0^2/(4 mu_0)$；总 $w=epsilon_0 E^2=B^2/mu_0$，$overline(w)=1/2 epsilon_0 E_0^2$；坡印廷 $bold(S)=bold(E) times bold(H)$；光强 $I=c overline(w)=1/2 E_0 H_0=1/2 epsilon_0 c E_0^2=(c B_0^2)/(2 mu_0)$。真空正入射：全吸收光压 $p=I/c$，全反射 $p=2I/c$；平均动量密度 $overline(g)=I/c^2$；受力 $F=P/c$ 或 $2P/c$；各向同性点光源 $I=P/(4 pi r^2)$。
+      #lab[能流·光强·辐射压] 真空 $E=c B$；瞬时 $w_e=1/2 epsilon_0 E^2$ ↔ $w_m=1/2 epsilon_0(c B)^2$（$=B^2/(2 mu_0)$）；平均 $1/4 epsilon_0 E_0^2$、$1/4 epsilon_0(c B_0)^2$；总 $w=epsilon_0 E^2=epsilon_0(c B)^2$，$overline(w)=1/2 epsilon_0 E_0^2$；坡印廷 $bold(S)=bold(E) times bold(H)$；光强 $I=c overline(w)=1/2 E_0 H_0=1/2 epsilon_0 c E_0^2=1/2 epsilon_0 c(c B_0)^2$。真空正入射：全吸收光压 $p=I/c=1/2 epsilon_0 E_0^2=1/2 epsilon_0(c B_0)^2$，全反射 $p=2I/c$；平均动量密度 $overline(g)=I/c^2$；受力 $F=P/c$ 或 $2P/c$；各向同性点光源 $I=P/(4 pi r^2)$。
     ]
 
     #sec("第 17 章　光的干涉")
@@ -186,7 +186,7 @@
 
     #block(width: 100%, above: 2.6pt, below: 1pt)[
       #set par(justify: false, leading: 0.34em, spacing: 0.34em, first-line-indent: 0em)
-      #set text(size: 8.05pt)
+      #set text(size: 7.85pt)
       易错 12 条
       ①直导线磁场有 $pi$、圆电流中心无 $pi$；②$M$ 是单位体积磁矩、$j_s$ 是面电流密度 A/m；③电磁感应磁通角取面积法线与磁场夹角；④感生电场内部正比 $r$、外部反比 $r$；⑤双缝整数倍是明纹、单缝非零整数倍是暗纹；⑥薄膜干涉先判半波损失再判反射/透射；⑦光栅最高级次查 $90 degree$ 与缺级；⑧自然光过首片减半、后续用相邻夹角；⑨相对论碰撞守恒总能量与动量、静止质量之和可变；⑩氢原子能量 $prop -1/n^2$、无限深势阱能量 $prop n^2$；⑪波函数求概率先取模平方再积分；⑫光子 $E=p c$、有质量粒子 $E^2=p^2c^2+m_0^2c^4$。
     ]

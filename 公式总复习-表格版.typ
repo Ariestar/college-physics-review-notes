@@ -6,36 +6,36 @@
   title: "大学物理 B（下） 期末公式对照速记版",
   author: "wolllf (https://github.com/Ariestar)",
 )
-#set page(paper: "a4", margin: (x: 10mm, y: 9mm), numbering: none)
+#set page(paper: "a4", margin: (x: 7mm, y: 6mm), numbering: none)
 #set text(font: ("Times New Roman", "SimSun"), size: 8.0pt, lang: "zh", region: "cn")
-#set par(justify: false, leading: 0.46em, spacing: 0.5em, first-line-indent: 0em)
-#set table(inset: (x: 4pt, y: 2.4pt), stroke: 0.35pt + black)
+#set par(justify: false, leading: 0.37em, spacing: 0.38em, first-line-indent: 0em)
+#set table(inset: (x: 3.5pt, y: 1.8pt), stroke: 0.35pt + black)
 
 #let br = linebreak()
 #let T(..cells) = table(
-  columns: (2.5cm, 8.1cm, 8.1cm),
+  columns: (2.5cm, 8.55cm, 8.55cm),
   table.header(..cells.pos().slice(0, 3)),
   ..cells.pos().slice(3),
 )
-#let sec(t) = block(sticky: true, width: 100%, above: 10pt, below: 4pt)[
+#let sec(t) = block(sticky: true, width: 100%, above: 6pt, below: 2.5pt)[
   #set par(leading: 0.28em, spacing: 0.28em)
-  #text(size: 10.2pt)[#t]
+  #text(size: 9.8pt)[#t]
 ]
-#let part(t) = block(sticky: true, width: 100%, above: 14pt, below: 6pt)[
-  #align(center)[#text(size: 12pt)[#t]]
+#let part(t) = block(sticky: true, width: 100%, above: 8pt, below: 3pt)[
+  #align(center)[#text(size: 11.4pt)[#t]]
 ]
-#let note(body) = block(width: 100%, above: 3pt, below: 2pt)[
-  #set par(justify: false, leading: 0.45em, spacing: 0.45em)
+#let note(body) = block(width: 100%, above: 1.6pt, below: 1pt)[
+  #set par(justify: false, leading: 0.36em, spacing: 0.36em)
   #set text(size: 8.0pt)
   #body
 ]
 
-#align(center)[#text(size: 13pt)[武汉大学《大学物理 B（下）》期末公式对照速记版]]
+#align(center)[#text(size: 12.6pt)[武汉大学《大学物理 B（下）》期末公式对照速记版]]
+#v(1pt)
+#align(center)[#text(size: 7.6pt)[相似公式对照 · 相反规律对照 · 同一物理过程对照]]
+#v(1pt)
+#align(center)[#text(size: 7.6pt)[固定对应：$E <-> B$，$D <-> H$，$P <-> M$，$epsilon_0 <-> 1/mu_0$（介质 $epsilon <-> 1/mu$）]]
 #v(2pt)
-#align(center)[#text(size: 7.8pt)[相似公式对照 · 相反规律对照 · 同一物理过程对照]]
-#v(2pt)
-#align(center)[#text(size: 7.8pt)[固定对应：$E <-> B$，$D <-> H$，$P <-> M$，$epsilon_0 <-> 1/mu_0$（介质 $epsilon <-> 1/mu$）]]
-#v(4pt)
 
 #part("第一部分　电磁学（第 12～15 章）")
 
@@ -90,7 +90,7 @@
 )
 #note[口诀：小写偶极矩，大写除体积。电点磁叉，电乘面积，磁乘长度。]
 
-#v(2pt)
+#v(0.4pt)
 #T(
   [单位对照], [电], [磁],
   [偶极矩], [$p: "C" dot "m"$], [$m: "A" dot "m"^2$],
@@ -100,7 +100,7 @@
   [表面总量], [$Q_b: "C"$], [$I_s: "A"$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #T(
   [两种磁化方向], [轴向磁化圆柱], [环向磁化圆筒],
   [$M$ 方向], [轴向], [环向],
@@ -114,7 +114,6 @@
 // ---------- 4 ----------
 #sec("4. 麦克斯韦方程组")
 
-#v(1pt)
 #note[4.1 积分形式]
 #T(
   [形式], [电], [磁],
@@ -122,7 +121,7 @@
   [线积分], [$integral.cont_L bold(E) dot dif bold(l)=-dot(Phi)_B$], [$integral.cont_L bold(H) dot dif bold(l)=I_f+dot(Phi)_D$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[4.2 微分形式]
 #T(
   [形式], [电], [磁],
@@ -130,16 +129,16 @@
   [旋度], [$nabla times bold(E)=-(partial bold(B))/(partial t)$], [$nabla times bold(H)=bold(j)_f+(partial bold(D))/(partial t)$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[4.3 静态场简化]
 #T(
   [形式], [电], [磁],
-  [自由源], [$integral.cont_S bold(D) dot dif bold(S)=Q_f$], [$integral.cont_L bold(H) dot dif bold(l)=I_f$],
-  [束缚源], [$-integral.cont_S bold(P) dot dif bold(S)=Q_b$], [$integral.cont_L bold(M) dot dif bold(l)=I_s$],
-  [全部源], [$integral.cont_S epsilon_0 bold(E) dot dif bold(S)=Q$], [$integral.cont_L (bold(B)/mu_0) dot dif bold(l)=I$],
+  [自由源], [$∯_S bold(D) dot dif bold(S)=Q_f$], [$integral.cont_L bold(H) dot dif bold(l)=I_f$],
+  [束缚源], [$-∯_S bold(P) dot dif bold(S)=Q_b$], [$integral.cont_L bold(M) dot dif bold(l)=I_s$],
+  [全部源], [$∯_S epsilon_0 bold(E) dot dif bold(S)=Q$], [$integral.cont_L (bold(B)/mu_0) dot dif bold(l)=I$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[4.4 边界条件（无自由面电荷和自由面电流时）]
 #T(
   [边界条件], [电], [磁],
@@ -151,33 +150,32 @@
 // ---------- 5 ----------
 #sec("5. 常见电场与磁场模型")
 
-#v(1pt)
 #note[5.1 优先求辅助场]
 #T(
   [几何模型], [电 $D$], [磁 $H$],
   [无限长直线], [$lambda/(2 pi r)$], [$I/(2 pi r)$],
   [无限大平面], [$sigma/2$], [$K/2$],
   [两个相反平面之间], [$sigma$], [$K$],
-  [均匀圆柱内部], [$rho r/2$], [$j r/2$],
-  [均匀圆柱外部], [$rho R^2/(2r)$], [$j R^2/(2r)$],
-  [平行板 / 长螺线管], [$Q/S$], [$N I/l$],
+  [均匀圆柱内部], [$(rho r)/2$], [$(j r)/2$],
+  [均匀圆柱外部], [$(rho R^2)/(2r)$], [$(j R^2)/(2r)$],
+  [平行板 / 长螺线管], [$Q/S$], [$(N I)/l$],
 )
 #note[然后直接代：$E=D/epsilon$，$B=mu H$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[5.2 真空中的实际场]
 #T(
   [模型], [电场 $E$], [磁场 $B$],
-  [基本微元], [$dif q/(4 pi epsilon_0 r^2)$], [$(mu_0 I dif l sin theta)/(4 pi r^2)$],
+  [基本微元], [$(dif q)/(4 pi epsilon_0 r^2)$], [$(mu_0 I dif l sin theta)/(4 pi r^2)$],
   [无限长直线], [$lambda/(2 pi epsilon_0 r)$], [$(mu_0 I)/(2 pi r)$],
   [无限大平面], [$sigma/(2 epsilon_0)$], [$(mu_0 K)/2$],
-  [均匀实心圆柱内部], [$rho r/(2 epsilon_0)$], [$(mu_0 I r)/(2 pi R^2)$],
+  [均匀实心圆柱内部], [$(rho r)/(2 epsilon_0)$], [$(mu_0 I r)/(2 pi R^2)$],
   [圆环轴线], [$(q x)/(4 pi epsilon_0(R^2+x^2)^(3/2))$], [$(mu_0 I R^2)/(2(R^2+x^2)^(3/2))$],
   [圆环中心], [$0$], [$(mu_0 I)/(2 R)$],
   [平行板 / 螺线管], [$sigma/epsilon_0$], [$mu_0 n I$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[5.3 特殊磁场公式对照]
 #T(
   [模型], [完整], [一半],
@@ -185,7 +183,7 @@
   [圆电流], [$(mu_0 I)/(2 R)$], [$(mu_0 I)/(4 R)$],
   [长螺线管], [$mu_0 n I$], [端面 $(mu_0 n I)/2$],
 )
-#v(2pt)
+#v(0.4pt)
 #T(
   [其他模型], [公式], [条件 / 说明],
   [有限长直导线], [$B=(mu_0 I)/(4 pi r)(sin theta_1+sin theta_2)$], [角从垂线量，垂足在两端之间],
@@ -199,19 +197,18 @@
 // ---------- 6 ----------
 #sec("6. 电流、受力与运动")
 
-#v(1pt)
 #note[6.1 电流与电阻]
 #T(
   [物理量], [宏观形式], [微观形式],
   [电流], [$I=(dif q)/(dif t)$], [$bold(j)=n q bold(v)_d$],
   [欧姆定律], [$U=I R$], [$bold(j)=sigma bold(E)$],
-  [电阻], [$R=rho l/S$], [$rho=1/sigma$],
+  [电阻], [$R=(rho l)/S$], [$rho=1/sigma$],
   [焦耳热功率], [$P=I^2 R$], [$p_V=bold(j) dot bold(E)$],
   [电流计算], [$I=j S$], [$I=n q v_d S$],
 )
-#note[$nabla dot bold(j)=-(partial rho_q)/(partial t)$；旋转带电体 $I=Q/T=Q omega/(2 pi)$。]
+#note[$nabla dot bold(j)=-(partial rho_q)/(partial t)$；旋转带电体 $I=Q/T=(Q omega)/(2 pi)$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[6.2 点乘与叉乘]
 #T(
   [物理量], [点乘 $cos theta$], [叉乘 $sin theta$],
@@ -222,23 +219,23 @@
 )
 #note[匀强磁场任意弯曲导线：$bold(F)=I bold(L)_(A B) times bold(B)$；平行电流单位长：$F/l=(mu_0 I_1 I_2)/(2 pi d)$，同向相吸、反向相斥。]
 
-#v(2pt)
+#v(0.4pt)
 #note[6.3 带电粒子运动]
 #T(
   [项目], [电场加速], [磁场偏转],
-  [受力], [$F=q E$], [$bold(F)=q bold(v) times bold(B)$，大小 $|q|v B sin theta$],
-  [核心方程], [$q E=m a$，$q U=1/2 m v^2$], [$|q| v_(perp) B=(m v_(perp)^2)/R$],
+  [受力], [$F=q E$], [$bold(F)=q bold(v) times bold(B)$，大小 $abs(q) v B sin theta$],
+  [核心方程], [$q E=m a$，$q U=1/2 m v^2$], [$abs(q) v_(perp) B=(m v_(perp)^2)/R$],
   [能否做功], [可以], [不做功],
   [运动规律], [速率可以变化], [速率不变],
 )
-#note[$v=sqrt((2|q|U)/m)$，$R=(m v_(perp))/(|q|B)$，$T=(2 pi m)/(|q|B)$，$omega=(|q|B)/m$，$h=v_(parallel) T$；以上按非相对论。]
+#note[$v=sqrt((2 abs(q) U)/m)$，$R=(m v_(perp))/(abs(q) B)$，$T=(2 pi m)/(abs(q) B)$，$omega=(abs(q) B)/m$，$h=v_(parallel) T$；以上按非相对论。]
 
-#v(2pt)
+#v(0.4pt)
 #T(
   [综合模型], [公式], [条件 / 说明],
   [速度选择器], [$v=E/B$], [电场力与磁场力平衡],
-  [比荷], [$|q|/m=(2U)/(B^2 R^2)$], [加速后进入匀强磁场],
-  [霍尔电压], [$U_H=(I B)/(n|q|d)$], [$d$ 为厚度],
+  [比荷], [$abs(q)/m=(2U)/(B^2 R^2)$], [加速后进入匀强磁场],
+  [霍尔电压], [$U_H=(I B)/(n abs(q) d)$], [$d$ 为厚度],
   [霍尔系数], [$R_H=1/(n q)$], [带符号],
 )
 
@@ -249,11 +246,11 @@
   [原因], [导体运动], [磁场变化],
   [来源], [磁场力引起电荷分离], [感生电场],
   [基本公式], [$integral (bold(v) times bold(B)) dot dif bold(l)$], [$integral.cont bold(E)_"ind" dot dif bold(l)$],
-  [典型大小], [$B l v$], [$N S |(dif B)/(dif t)|$],
+  [典型大小], [$B l v$], [$N S abs((dif B)/(dif t))$],
 )
-#note[统一公式：$cal(E)=-N (dif(B S cos theta))/(dif t)$。]
+#note[统一公式：$cal(E)=-(N (dif(B S cos theta)))/(dif t)$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[7.1 三种变化方式]
 #T(
   [变化量], [几何关系], [电动势],
@@ -262,20 +259,20 @@
   [面积变化，转棒], [$S=1/2 l^2 theta$], [$1/2 B omega l^2$（大小）],
   [角度变化], [$theta=omega t$], [$N B S omega sin omega t$],
 )
-#note[转棒一般公式：$|cal(E)|=1/2 B omega(r_2^2-r_1^2)$。]
+#note[转棒一般公式：$abs(cal(E))=1/2 B omega(r_2^2-r_1^2)$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[7.2 滑动导体棒]
 #T(
   [步骤], [基本公式], [展开结果],
   [磁通量], [$Phi=B S$], [$B l x$],
-  [电动势], [$|cal(E)|=|dot(Phi)|$], [$B l v$],
+  [电动势], [$abs(cal(E))=abs(dot(Phi))$], [$B l v$],
   [电流], [$cal(E)/R$], [$(B l v)/R$],
   [安培力], [$B I l$], [$(B^2 l^2 v)/R$],
   [功率], [$F v$], [$(B^2 l^2 v^2)/R$],
   [终极速度], [$F_"外"=F_A$], [$(F_"外" R)/(B^2 l^2)$],
 )
-#note[通过的净电荷量大小：$|q|=(N|Delta Phi_B|)/R$，要求电阻恒定、自感可忽略或首末电流相同。]
+#note[通过的净电荷量大小：$abs(q)=(N abs(Delta Phi_B))/R$，要求电阻恒定、自感可忽略或首末电流相同。]
 
 // ---------- 8 ----------
 #sec("8. 感生电场与位移电流")
@@ -284,11 +281,11 @@
   [变化的量], [$B$], [$D$],
   [产生的量], [$E$], [$H$],
   [环路定理], [$integral.cont bold(E) dot dif bold(l)=-dot(Phi)_B$], [$integral.cont bold(H) dot dif bold(l)=dot(Phi)_D$],
-  [内部 $r<R$], [$E=r/2 |dot(B)|$], [$H=r/2 |dot(D)|$],
-  [外部 $r>R$], [$E=R^2/(2r)|dot(B)|$], [$H=R^2/(2r)|dot(D)|$],
+  [内部 $r<R$], [$E=r/2 abs(dot(B))$], [$H=r/2 abs(dot(D))$],
+  [外部 $r>R$], [$E=R^2/(2r) abs(dot(B))$], [$H=R^2/(2r) abs(dot(D))$],
 )
-#note[右列假设无传导电流穿过所选曲面，内外公式对应圆形区域内均匀变化的场。统一计算：$ "场强" times 2 pi r = "通量变化率的大小" $，$S_"有效"=pi min(r,R)^2$。]
-#note[位移电流：$bold(j)_d=(partial bold(D))/(partial t)$，$I_d=(dif Phi_D)/(dif t)$，$I_d=epsilon S (dif E)/(dif t)$（均匀垂直电场），$I_d=C (dif U)/(dif t)$（固定电容）。]
+#note[右列假设无传导电流穿过所选曲面，内外公式对应圆形区域内均匀变化的场。统一计算：$"场强" times 2 pi r = "通量变化率的大小"$，$S_"有效"=pi min(r,R)^2$。]
+#note[位移电流：$bold(j)_d=(partial bold(D))/(partial t)$，$I_d=(dif Phi_D)/(dif t)$，$I_d=(epsilon S (dif E))/(dif t)$（均匀垂直电场），$I_d=(C (dif U))/(dif t)$（固定电容）。]
 
 // ---------- 9 ----------
 #sec("9. 电容与电感")
@@ -297,21 +294,21 @@
   [基本关系], [$Q=C U$], [$Psi=L I$],
   [定义], [$C=Q/U$], [$L=(N Phi)/I$],
   [结构], [$C=(epsilon S)/d$], [$L=(mu N^2 S)/l$],
-  [动态关系], [$I=C (dif U)/(dif t)$], [$cal(E)=-L (dif I)/(dif t)$],
+  [动态关系], [$I=(C (dif U))/(dif t)$], [$cal(E)=-(L (dif I))/(dif t)$],
   [储能], [$1/2 C U^2$], [$1/2 L I^2$],
   [储能], [$Q^2/(2C)$], [$Psi^2/(2L)$],
   [储能], [$1/2 Q U$], [$1/2 Psi I$],
   [不能突变], [电压], [电流],
   [时间常数], [$R C$], [$L/R$],
 )
-#v(2pt)
+#v(0.4pt)
 #T(
   [项目], [自感], [互感],
   [定义], [$L=(N Phi)/I$], [$M=(N_2 Phi_(21))/I_1$],
   [典型螺线管], [$(mu N^2 S)/l$], [$(mu N_1 N_2 S_"公共")/l$],
   [电动势], [$-L dot(I)$], [$-M dot(I)_1$],
 )
-#note[$|M|=k sqrt(L_1 L_2)$，$L_"串联"=L_1+L_2+-2|M|$，同轴电缆 $L=(mu l)/(2 pi) ln(R_2/R_1)$，LC 振荡 $omega=1/sqrt(L C)$、$T=2 pi sqrt(L C)$。]
+#note[$abs(M)=k sqrt(L_1 L_2)$，$L_"串联"=L_1+L_2+-2 abs(M)$，同轴电缆 $L=(mu l)/(2 pi) ln(R_2/R_1)$，LC 振荡 $omega=1/sqrt(L C)$、$T=2 pi sqrt(L C)$。]
 
 // ---------- 10 ----------
 #sec("10. 电场能量与磁场能量")
@@ -328,7 +325,6 @@
 
 // ---------- 11 ----------
 #sec("11. 电磁波")
-#v(1pt)
 #note[11.1 真空与均匀无损介质]
 #T(
   [项目], [真空], [均匀无损介质],
@@ -339,7 +335,7 @@
   [频率波长], [$c=lambda_0 nu$], [$u=lambda nu$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[11.2 真空平面行波]
 #T(
   [项目], [电场形式], [磁场形式],
@@ -350,13 +346,13 @@
 )
 #note[坡印廷矢量 $bold(S)=bold(E) times bold(H)$，$I=c overline(w)=1/2 E_0 H_0$；波动方程 $nabla^2 bold(E)=1/u^2 partial_t^2 bold(E)$，$nabla^2 bold(B)=1/u^2 partial_t^2 bold(B)$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[11.3 吸收与反射（真空正入射）]
 #T(
   [项目], [完全吸收], [完全反射],
-  [光压], [$I/c$], [$2I/c$],
-  [作用力], [$P/c$], [$2P/c$],
-  [单光子传递动量], [$h/lambda$], [$2h/lambda$],
+  [光压], [$I/c$], [$(2I)/c$],
+  [作用力], [$P/c$], [$(2P)/c$],
+  [单光子传递动量], [$h/lambda$], [$(2h)/lambda$],
 )
 #note[平均动量密度 $overline(g)=I/c^2$。]
 
@@ -370,7 +366,7 @@
   [光强], [$(sqrt(I_1)+sqrt(I_2))^2$], [$(sqrt(I_1)-sqrt(I_2))^2$],
   [等光强], [$4I_0$], [$0$],
 )
-#note[总光强 $I=I_1+I_2+2sqrt(I_1 I_2)cos Delta phi$，等光强 $I=4I_0 cos^2(Delta phi/2)$。]
+#note[总光强 $I=I_1+I_2+2sqrt(I_1 I_2)cos Delta phi$，等光强 $I=4I_0 cos^2((Delta phi)/2)$。]
 
 // ---------- 13 ----------
 #sec("13. 双缝、单缝、光栅")
@@ -384,42 +380,42 @@
   [中央宽度], [$(D lambda)/d$], [$(2 f lambda)/a$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[13.1 双缝干涉]
 #T(
   [项目], [明纹], [暗纹],
   [条件], [$d sin theta=k lambda$], [$d sin theta=(k-1/2)lambda$],
-  [第 $k$ 条位置大小], [$k(D lambda)/d$], [$(k-1/2)(D lambda)/d$],
-  [两侧第 $k$ 条距离], [$2k(D lambda)/d$], [$(2k-1)(D lambda)/d$],
+  [第 $k$ 条位置大小], [$(k(D lambda))/d$], [$((k-1/2)(D lambda))/d$],
+  [两侧第 $k$ 条距离], [$(2k(D lambda))/d$], [$((2k-1)(D lambda))/d$],
 )
 #note[$Delta x=(D lambda)/d$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[13.2 单缝衍射]
 #T(
   [项目], [暗纹], [次明纹（近似）],
   [条件], [$a sin theta=k lambda$], [$a sin theta approx (k+1/2)lambda$],
   [半波带数], [$2k$], [$2k+1$],
 )
-#note[$N_"半波带"=(2a|sin theta|)/lambda$，$W_0=(2 f lambda)/a$，$W=(f lambda)/a$；精确光强 $I=I_0((sin beta)/beta)^2$，$beta=(pi a sin theta)/lambda$。]
+#note[$N_"半波带"=(2a abs(sin theta))/lambda$，$W_0=(2 f lambda)/a$，$W=(f lambda)/a$；精确光强 $I=I_0((sin beta)/beta)^2$，$beta=(pi a sin theta)/lambda$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[13.3 光栅衍射]
 #T(
   [条件], [光栅主极大], [单缝暗纹],
   [公式], [$d sin theta=k lambda$], [$a sin theta=m lambda$],
   [关系], [$d=a+b$], [两条件同时成立就缺级],
 )
-#note[$k_"缺级"=m d/a$，$a_"min"=d/k_"缺级"$。]
+#note[$k_"缺级"=(m d)/a$，$a_"min"=d/k_"缺级"$。]
 
-#v(2pt)
+#v(0.4pt)
 #T(
   [问题], [公式], [说明],
-  [最大级次，不取 $90 degree$], [$|k|<d/lambda$], [取满足条件的整数],
+  [最大级次，不取 $90 degree$], [$abs(k)<d/lambda$], [取满足条件的整数],
   [谱线总数], [$2k_"max"+1-N_"缺级"$], [$k_"max"$ 为最高级],
   [谱线重合], [$k_1 lambda_1=k_2 lambda_2$], [不同波长同级重叠],
   [屏幕位置], [$x=f tan theta$], [焦平面],
-  [分辨本领], [$lambda/(Delta lambda)=|k|N$], [$N$ 为总缝数],
+  [分辨本领], [$lambda/(Delta lambda)=abs(k) N$], [$N$ 为总缝数],
   [角分散率], [$(dif theta)/(dif lambda)=k/(d cos theta)$], [角色散],
   [斜入射], [$d(sin theta-sin i)=k lambda$], [有符号传播角],
 )
@@ -460,20 +456,20 @@
   [项目], [杨氏双缝], [迈克耳孙],
   [经过次数], [一次], [两次],
   [附加光程], [$(n-1)e$], [$2(n-1)e$],
-  [移动条数], [$(n-1)e/lambda_0$], [$(2(n-1)e)/lambda_0$],
+  [移动条数], [$((n-1)e)/lambda_0$], [$(2(n-1)e)/lambda_0$],
 )
-#note[双缝 $x_0=(D(n-1)e)/d$，向覆盖薄片的一侧移动；迈克耳孙动镜 $N=(2 Delta d)/lambda_0$，气室 $N=(2L|Delta n|)/lambda_0$。]
+#note[双缝 $x_0=(D(n-1)e)/d$，向覆盖薄片的一侧移动；迈克耳孙动镜 $N=(2 Delta d)/lambda_0$，气室 $N=(2L abs(Delta n))/lambda_0$。]
 
 // ---------- 17 ----------
 #sec("17. 单缝衍射与圆孔衍射")
 #T(
   [项目], [单缝], [圆孔],
   [参数], [缝宽 $a$], [孔径 $D$],
-  [第一暗纹角度（小角度）], [$lambda/a$], [$1.22 lambda/D$],
-  [中央半宽或半径], [$(f lambda)/a$], [$1.22 (f lambda)/D$],
-  [中央全宽或直径], [$(2 f lambda)/a$], [$2.44 (f lambda)/D$],
+  [第一暗纹角度（小角度）], [$lambda/a$], [$(1.22 lambda)/D$],
+  [中央半宽或半径], [$(f lambda)/a$], [$(1.22 (f lambda))/D$],
+  [中央全宽或直径], [$(2 f lambda)/a$], [$(2.44 (f lambda))/D$],
 )
-#note[瑞利判据 $theta_"min"=1.22 lambda/D$，$Delta y_"min"=L theta_"min"$，$D_"min"=1.22 lambda/theta$。]
+#note[瑞利判据 $theta_"min"=(1.22 lambda)/D$，$Delta y_"min"=L theta_"min"$，$D_"min"=(1.22 lambda)/theta$。]
 
 // ---------- 18 ----------
 #sec("18. 光的偏振")
@@ -486,7 +482,7 @@
 )
 #note[多块偏振片 $I=I_0/2 product_i cos^2 theta_i$（自然光入射，取相邻两片夹角）；三块偏振片首尾正交 $I=(I_0/8)sin^2 2alpha$，$I_"max"=I_0/8$。]
 
-#v(2pt)
+#v(0.4pt)
 #note[18.2 混合光]
 #T(
   [项目], [公式], [说明],
@@ -496,7 +492,7 @@
   [偏振度], [$(I_"max"-I_"min")/(I_"max"+I_"min")$], [介于 $0$ 与 $1$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[18.3 布儒斯特角与临界角]
 #T(
   [项目], [布儒斯特角], [全反射临界角],
@@ -522,7 +518,7 @@
   [物理量], [正变换], [逆变换],
   [位置], [$x'=gamma(x-u t)$], [$x=gamma(x'+u t')$],
   [时间], [$t'=gamma(t-(u x)/c^2)$], [$t=gamma(t'+(u x')/c^2)$],
-  [速度], [$v'=(v-u)/(1-u v/c^2)$], [$v=(v'+u)/(1+u v'/c^2)$],
+  [速度], [$v'=(v-u)/(1-(u v)/c^2)$], [$v=(v'+u)/(1+(u v')/c^2)$],
 )
 #note[口诀：正变换减，逆变换加。时空间隔 $c^2 Delta t^2-Delta x^2=c^2 Delta t'^2-Delta x'^2$。]
 
@@ -621,10 +617,10 @@
   [相邻能级差], [越来越小], [越来越大],
   [动量大小], [$prop 1/n$], [$prop n$],
   [物质波波长], [$prop n$], [$prop 1/n$],
-  [跃迁], [$h nu=|Delta E|$], [$h nu=|Delta E|$],
+  [跃迁], [$h nu=abs(Delta E)$], [$h nu=abs(Delta E)$],
 )
 
-#v(2pt)
+#v(0.4pt)
 #note[25.1 氢原子]
 #note[$m_e v r=n planck$，$(m_e v^2)/r=e^2/(4 pi epsilon_0 r^2)$。]
 #T(
@@ -636,7 +632,7 @@
   [势能], [$-27.2/n^2 "eV"$], [$E=-E_k$],
   [总能量], [$-13.6/n^2 "eV"$], [—],
 )
-#note[类氢离子 $r_n=(a_0 n^2)/Z$，$E_n=-13.6 Z^2/n^2 "eV"$；光谱 $1/lambda=R_H Z^2(1/n_f^2-1/n_i^2)$（$n_i>n_f$）；大量原子从第 $n$ 能级向下跃迁最多 $N=n(n-1)/2$ 条。]
+#note[类氢离子 $r_n=(a_0 n^2)/Z$，$E_n=-(13.6 Z^2)/n^2 "eV"$；光谱 $1/lambda=R_H Z^2(1/n_f^2-1/n_i^2)$（$n_i>n_f$）；大量原子从第 $n$ 能级向下跃迁最多 $N=(n(n-1))/2$ 条。]
 #T(
   [光谱], [终态], [区域],
   [莱曼系], [$1$], [紫外],
@@ -650,7 +646,7 @@
   [已知量], [非相对论], [相对论],
   [速度], [$lambda=h/(m v)$], [$lambda=h/(gamma m_0 v)$],
   [动能], [$lambda=h/sqrt(2m E_k)$], [$lambda=(h c)/sqrt(E_k(E_k+2m_0 c^2))$],
-  [加速电压], [$lambda=h/sqrt(2m|q|U)$], [$lambda=(h c)/sqrt(|q|U(|q|U+2m_0 c^2))$],
+  [加速电压], [$lambda=h/sqrt(2m abs(q) U)$], [$lambda=(h c)/sqrt(abs(q) U (abs(q) U+2m_0 c^2))$],
 )
 #note[电子低速快速计算 $lambda("nm")=1.227/sqrt(U("V"))$；$lambda_C=h/(m_e c)$，$lambda_"dB"=h/p$。]
 
@@ -661,34 +657,34 @@
   [位置与动量], [$Delta x Delta p_x >= planck/2$], [海森堡不确定关系],
   [位置与速度（低速）], [$Delta x Delta v_x >= planck/(2m)$], [非相对论],
   [能量与时间估算], [$Delta E Delta t >~ planck/2$], [常用估算],
-  [概率密度], [$rho=|Psi|^2$], [Born 统计解释],
-  [归一化], [$integral_(-oo)^(+oo)|Psi|^2 dif x=1$], [全空间概率为 $1$],
-  [区间概率], [$P(a,b)=integral_a^b |Psi|^2 dif x$], [—],
-  [位置平均值], [$⟨x⟩=integral x|Psi|^2 dif x$], [—],
+  [概率密度], [$rho=abs(Psi)^2$], [Born 统计解释],
+  [归一化], [$integral_(-oo)^(+oo) abs(Psi)^2 dif x=1$], [全空间概率为 $1$],
+  [区间概率], [$P(a,b)=integral_a^b abs(Psi)^2 dif x$], [—],
+  [位置平均值], [$⟨x⟩=integral x abs(Psi)^2 dif x$], [—],
   [标准差], [$Delta x=sqrt(⟨x^2⟩-⟨x⟩^2)$], [—],
 )
 
 // ---------- 28 ----------
 #sec("28. 薛定谔方程与一维无限深势阱")
-#note[含时方程 $i planck (partial Psi)/(partial t)=-(planck^2)/(2m)(partial^2 Psi)/(partial x^2)+U Psi$；定态方程 $(dif^2 psi)/(dif x^2)+(2m)/(planck^2)(E-U)psi=0$；定态波函数 $Psi(x,t)=psi(x)e^(-i E t/planck)$。]
+#note[含时方程 $(i planck (partial Psi))/(partial t)=-(planck^2)/(2m)(partial^2 Psi)/(partial x^2)+U Psi$；定态方程 $(dif^2 psi)/(dif x^2)+(2m)/(planck^2)(E-U)psi=0$；定态波函数 $Psi(x,t)=psi(x)e^(-(i E t)/planck)$。]
 #T(
   [物理量], [公式], [说明],
   [边界条件], [$psi(0)=psi(a)=0$], [阱外 $psi=0$],
   [波函数], [$psi_n=sqrt(2/a) sin((n pi x)/a)$], [$0<x<a$],
   [概率密度], [$2/a sin^2((n pi x)/a)$], [—],
-  [波长], [$lambda_n=2a/n$], [—],
-  [波数], [$k_n=n pi/a$], [—],
+  [波长], [$lambda_n=(2a)/n$], [—],
+  [波数], [$k_n=(n pi)/a$], [—],
   [能量], [$E_n=(n^2 h^2)/(8m a^2)$], [$n=1,2,dots$],
   [阱内节点数], [$n-1$], [—],
   [概率峰数], [$n$], [—],
   [平均位置], [$a/2$], [对称性],
 )
-#note[概率万能积分公式：$P(x_1,x_2)=[x/a-1/(2n pi) sin(2n pi x/a)]_(x_1)^(x_2)$。]
+#note[概率万能积分公式：$P(x_1,x_2)=[x/a-1/(2n pi) sin((2n pi x)/a)]_(x_1)^(x_2)$。]
 #T(
   [区域], [概率], [说明],
   [$0~a/2$], [$1/2$], [对称],
   [$0~a/4$], [$1/4-1/(2pi)$], [基态常见结果],
-  [$a/4~3a/4$], [$1/2+1/pi$], [—],
+  [$a/4~(3a)/4$], [$1/2+1/pi$], [—],
   [$0~a$], [$1$], [归一化],
 )
 
@@ -706,11 +702,11 @@
   [圆柱内外], [内部 $prop r$], [外部 $prop 1/r$],
   [平动与转动], [$B l v$], [$1/2 B omega l^2$],
   [储能], [$1/2 C U^2$], [$1/2 L I^2$],
-  [能量密度], [$E D/2$], [$B H/2$],
-  [光压], [吸收 $I/c$], [反射 $2I/c$],
+  [能量密度], [$(E D)/2$], [$(B H)/2$],
+  [光压], [吸收 $I/c$], [反射 $(2I)/c$],
   [插入薄片], [双缝 $(n-1)e$], [迈克耳孙 $2(n-1)e$],
   [整数倍波长], [双缝明纹], [单缝暗纹],
-  [衍射中央宽度], [单缝 $2 f lambda/a$], [圆孔 $2.44 f lambda/D$],
+  [衍射中央宽度], [单缝 $(2 f lambda)/a$], [圆孔 $(2.44 f lambda)/D$],
   [等厚干涉], [劈尖 $x prop k$], [牛顿环 $r^2 prop k$],
   [偏振], [自然光减半], [线偏振乘 $cos^2 theta$],
   [特殊角], [起偏角用 $tan$], [临界角用 $sin$],
